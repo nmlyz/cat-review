@@ -26,6 +26,7 @@ LINE = "He calls me his baby, then locks me out of the bedroom at 3 a.m. like a 
 
 def main():
     assert LINE.strip() != "", "entry must not be only whitespace"
+    assert LINE == LINE.strip(), "entry must have no leading or trailing whitespace"
     assert 1 <= len(LINE) <= 120, "entry must be 1-120 characters"
     assert "\n" not in LINE, "entry must be a single line"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
